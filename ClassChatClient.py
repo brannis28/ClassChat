@@ -25,7 +25,7 @@ class Client():
                         while "\n" in buff:
                             line, buff = buff.split("\n", 1)
                             pckt = json.loads(line)
-                            print(f"[{pckt['sender']}]: {pckt['text']}")
+                            print(f"\n[{pckt['sender']}]: {pckt['text']}")
                     else:
                         print("Server disconnect")
                         self.clientSocket.close()
